@@ -1,0 +1,217 @@
+/*
+===============================
+Estilos Generales y Tipografía (Tema: Romántico/Clásico)
+===============================
+*/
+body {
+    font-family: 'Lora', serif; /* Fuente suave para el cuerpo */
+    margin: 0;
+    padding: 0;
+    background-color: #f7f3f0; /* Fondo crema claro */
+    color: #3d3d3d;
+    line-height: 1.7;
+}
+
+/* Tipografía elegante de Google Fonts */
+.titulo-principal {
+    font-family: 'Playfair Display', serif; /* Fuente elegante para el título */
+    font-size: 3.2rem;
+    color: #6a053c; /* Borgoña profundo */
+    margin-bottom: 0.5rem;
+}
+
+.subtitulo {
+    font-size: 1.4rem;
+    color: #9c27b0; /* Lila suave */
+    font-style: italic;
+    font-weight: 400;
+}
+
+.titulo-seccion {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #c2007f; /* Rosa profundo */
+    text-align: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #f06292;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/*
+===============================
+Layout y Secciones
+===============================
+*/
+.hero {
+    background: linear-gradient(rgba(247, 243, 240, 0.7), rgba(247, 243, 240, 0.9)), url('URL_IMAGEN_ROMANTICA_FONDO') no-repeat center center/cover; /* Imagen de fondo suave */
+    text-align: center;
+    padding: 100px 20px;
+    border-bottom: 5px solid #e91e63;
+}
+
+.contenido-principal {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 50px 30px;
+    margin-bottom: 40px;
+    border-radius: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/*
+===============================
+Estilos del Poema
+===============================
+*/
+.seccion-poema {
+    border: 1px solid #f06292;
+}
+
+.carta {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.15rem;
+}
+
+.poema-estrofa {
+    margin-bottom: 1.8rem;
+    font-style: italic;
+    color: #4a4a4a;
+    line-height: 1.8;
+}
+
+.firma-mensaje {
+    margin-top: 30px;
+    font-weight: 700;
+    color: #c2007f;
+    font-size: 1.2rem;
+}
+
+.firma {
+    text-align: right;
+    font-style: normal;
+    font-weight: bold;
+    color: #6a053c;
+    margin-top: 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+}
+
+/*
+===============================
+Estilos de la Galería (Fotos de Amor)
+===============================
+*/
+.galeria-fotos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.foto-item {
+    width: 30%;
+    min-width: 200px;
+    text-align: center;
+}
+
+.foto-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%; /* Imágenes en círculo, muy romántico */
+    border: 5px solid #ffc1e3;
+    transition: transform 0.3s ease;
+}
+
+.foto-item img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #f06292;
+}
+
+.foto-item p {
+    color: #777;
+    font-size: 0.9rem;
+    margin-top: 10px;
+}
+
+/*
+===============================
+Estilos del Ritual Final y Botones
+===============================
+*/
+.pregunta-final {
+    font-size: 2.5rem;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #e91e63; /* El color principal de la pasión */
+    margin: 40px 0;
+}
+
+.botones-accion {
+    margin-top: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 18px 40px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 1.4rem;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.btn-si {
+    background-color: #e91e63; 
+    color: white;
+    border: 3px solid #e91e63;
+}
+
+.btn-si:hover {
+    background-color: #c2007f;
+    border-color: #c2007f;
+}
+
+.btn-no {
+    background-color: #f7f3f0;
+    color: #e91e63;
+    border: 3px solid #f06292;
+}
+
+.btn-no:hover {
+    background-color: #ffc1e3;
+    color: #6a053c;
+}
+
+/*
+===============================
+Pie de Página
+===============================
+*/
+.pie-pagina {
+    text-align: center;
+    padding: 25px;
+    background-color: #fff0f5; /* Rosa muy pálido */
+    color: #6a053c;
+    font-size: 0.9rem;
+    border-top: 1px solid #f06292;
+}
